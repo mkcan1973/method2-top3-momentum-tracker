@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-11-02T21:34:23.241139+00:00",
+  "cached_at": "2026-12-02T16:34:29.292218+00:00",
   "tickers": [
     "MMM",
     "AOS",
@@ -270,7 +270,6 @@
     "JNJ",
     "JCI",
     "JPM",
-    "KVUE",
     "KDP",
     "KEY",
     "KEYS",
@@ -348,6 +347,7 @@
     "NXPI",
     "ORLY",
     "OXY",
+    "OKTA",
     "ODFL",
     "OMC",
     "ON",
